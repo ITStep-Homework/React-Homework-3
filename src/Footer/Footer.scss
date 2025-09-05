@@ -1,0 +1,59 @@
+@use '../assets/reset.scss';
+@use '../assets/const.scss' as *;
+
+
+#footer {
+    background: #f9f9f9;
+    padding: 64px 165px 48px;
+}
+
+
+.footer__container {
+    @include flex-x();
+
+    .footer__left {
+        @include flex-x();
+        gap: 30px;
+
+        .footer__text {
+            width: 300px;
+        }
+    }
+
+    .footer__right {
+        .footer__title {
+            font-family: $font-family;
+            font-weight: 700;
+            font-size: 16px;
+            letter-spacing: 0.02em;
+            color: $secondary;
+        }
+
+        .footer__contacts {
+            @include flex-x();
+            
+            &-twitter, &-facebook, &-instagram {
+                width: 32px;
+                height: 32px;
+                background: #FFFFFF;
+                border: 1px solid #E6E6E6;
+                box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.1);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-top: 16px;
+                margin-right: 12px;
+                cursor: pointer;
+
+                &:hover {
+                    background: #655d5d;
+                    
+                    svg path {
+                        fill: #FFFFFF;
+                    }
+                }
+            }
+        }
+    }
+}

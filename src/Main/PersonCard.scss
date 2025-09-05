@@ -1,0 +1,62 @@
+@use '../assets/reset.scss';
+@use '../assets/const.scss' as *;
+
+
+.main__card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    &__info {
+        h4 {
+            max-width: 250px;
+            font-family: $font-family;
+            font-size: 18px;
+            font-weight: 700;
+            color: $navbar-color;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        p {
+            font-family: $font-family;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 8px;
+            line-height: 1.4;
+
+            strong {
+                color: $navbar-color;
+                font-weight: 600;
+            }
+        }
+    }
+
+    .main__btn-delete {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: #dc3545;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 6px;
+        font-family: $font-family;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+            background: darken(#dc3545, 10%);
+        }
+    }
+}
